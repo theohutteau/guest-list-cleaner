@@ -1,0 +1,12 @@
+{
+  "name": "guest-list-cleaner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny paid utility for fashion and PR teams on Vercel + Stripe.",
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "stripe": "^18.0.0"
+  }
+}
